@@ -1,0 +1,12 @@
+[
+  { "name": "thermal",    "match": "shutdown|thermal|temperature" },
+  { "name": "connection", "match": "connection lost|disconnected|reconnecting" },
+  { "name": "auth",       "match": "Authentication failed" },
+  { "name": "hardware",   "match": "hardware fault|I/O error|CRC mismatch" },
+  { "name": "overflow",   "match": "buffer overflow|stack overflow" },
+  { "name": "timeout",    "match": "timed out|watchdog timeout" },
+  { "name": "fatal",      "match": "Fatal:" },
+  { "name": "sensor",     "match": "reading out of range|communication failure" },
+  { "name": "clock",      "match": "clock drift" },
+  { "name": "disk",       "match": "disk I/O error" }
+]
